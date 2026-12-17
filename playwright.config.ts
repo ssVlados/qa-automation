@@ -2,6 +2,7 @@ import { defineConfig, devices } from '@playwright/test';
 
 export default defineConfig({
   testDir: './e2e',
+  testIgnore: ['**/wait-experiment*.spec.ts'],
   timeout: 30_000,
   expect: { timeout: 7_000 },
   fullyParallel: true,
